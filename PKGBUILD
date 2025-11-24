@@ -1,11 +1,11 @@
-# Maintainer: Votre Nom <email@example.com>
+# Maintainer: Votre Nom <jerome@nuage66.net>
 pkgname=facelogin
 pkgver=1.0.0
 pkgrel=1
-pkgdesc="Authentification faciale pour Linux"
+pkgdesc="tool for unlocking linux session by facial recognition"
 arch=('any')
 url="https://github.com/zourit77/facelogin"+
-license=('MIT')
+license=('AGPL-3.0 license')
 depends=('python' 'python-opencv' 'python-face_recognition' 'python-numpy' 'pam')
 makedepends=('python-setuptools')
 source=("facelogin-$pkgver.tar.gz")
@@ -23,3 +23,4 @@ package() {
   install -m755 src/scripts/facelogin-auth "$pkgdir/usr/bin/"
   install -m644 src/pam/facelogin "$pkgdir/etc/pam.d/"
 }
+reconnaisance_faciale
